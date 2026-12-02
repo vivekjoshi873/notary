@@ -56,38 +56,52 @@ export function HowItWorks() {
           ))}
         </div>
 
-        {/* Document Preparation Checklist Strip */}
+        {/* Document Preparation Checklist Strip with Consultation Photo */}
         <Reveal delay={0.2}>
           <div className="mt-10 bg-surface-light border border-border-light rounded-[8px] p-6 sm:p-8 lg:p-10">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
               <div className="lg:col-span-4">
-                <p className="text-[12px] uppercase tracking-[0.15em] font-medium text-gold">
-                  Before Your Visit
-                </p>
-                <h3 className="mt-2 font-serif font-normal text-navy text-[22px] sm:text-[24px] leading-[1.25]">
-                  Essential Chamber Checklist
-                </h3>
-                <p className="mt-2.5 text-[14.5px] leading-[1.65] text-ink-secondary">
-                  Please do not sign affidavits or powers of attorney prior to
-                  appearing before the Notary unless specifically instructed.
-                </p>
+                <div className="rounded-[6px] overflow-hidden border border-border-light bg-surface-white shadow-subtle">
+                  <div className="aspect-[16/10] w-full overflow-hidden">
+                    <img
+                      src="/images/client-consultation.jpg"
+                      alt="Client and legal counsel reviewing documents in chambers prior to execution"
+                      className="w-full h-full object-cover object-center"
+                    />
+                  </div>
+                </div>
               </div>
 
-              <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {DOCUMENT_CHECKLIST.map((item) => (
-                  <div
-                    key={item}
-                    className="flex items-start gap-3 bg-surface-white border border-border-light rounded-[6px] p-4"
-                  >
-                    <Check
-                      className="w-4 h-4 text-gold shrink-0 mt-1"
-                      strokeWidth={2}
-                    />
-                    <span className="text-[14.5px] leading-[1.55] text-ink-primary">
-                      {item}
-                    </span>
-                  </div>
-                ))}
+              <div className="lg:col-span-8">
+                <div className="mb-5">
+                  <p className="text-[12px] uppercase tracking-[0.15em] font-medium text-gold">
+                    Before Your Visit
+                  </p>
+                  <h3 className="mt-1.5 font-serif font-normal text-navy text-[22px] sm:text-[24px] leading-[1.25]">
+                    Essential Chamber Checklist
+                  </h3>
+                  <p className="mt-2 text-[14.5px] leading-[1.65] text-ink-secondary">
+                    Please do not sign affidavits or powers of attorney prior to
+                    appearing before the Notary unless specifically instructed.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  {DOCUMENT_CHECKLIST.map((item) => (
+                    <div
+                      key={item}
+                      className="flex items-start gap-3 bg-surface-white border border-border-light rounded-[6px] p-4"
+                    >
+                      <Check
+                        className="w-4 h-4 text-gold shrink-0 mt-1"
+                        strokeWidth={2}
+                      />
+                      <span className="text-[14px] leading-[1.55] text-ink-primary">
+                        {item}
+                      </span>
+                    </div>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

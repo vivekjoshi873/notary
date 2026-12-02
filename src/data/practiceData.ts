@@ -5,6 +5,8 @@ export interface ServiceItem {
   turnaround: string;
   examples: string[];
   iconName: "fileText" | "scale" | "stamp" | "globe" | "scroll" | "landmark";
+  imageSrc: string;
+  imageAlt: string;
 }
 
 export interface ProcessStep {
@@ -47,6 +49,8 @@ export const SERVICES: ServiceItem[] = [
     turnaround: "Same-day execution",
     examples: ["Name & Date of Birth", "Address & Heirship", "Gap Year & Indemnity"],
     iconName: "scroll",
+    imageSrc: "/images/stamping-desk.jpg",
+    imageAlt: "Notary preparing sworn affidavit documentation at wooden chamber desk",
   },
   {
     id: "poa",
@@ -56,6 +60,8 @@ export const SERVICES: ServiceItem[] = [
     turnaround: "Same-day execution",
     examples: ["General POA (GPA)", "Special POA (SPA)", "NRI Property & Banking"],
     iconName: "scale",
+    imageSrc: "/images/indian-advocate.jpg",
+    imageAlt: "Indian advocate and notary reviewing Power of Attorney instruments in chambers",
   },
   {
     id: "certified-copies",
@@ -65,6 +71,8 @@ export const SERVICES: ServiceItem[] = [
     turnaround: "While you wait",
     examples: ["Passports & Identity", "Academic Transcripts", "Corporate Resolutions"],
     iconName: "stamp",
+    imageSrc: "/images/legal-folders.jpg",
+    imageAlt: "Organised cream archival document folders in legal dossier box",
   },
   {
     id: "apostille",
@@ -74,6 +82,8 @@ export const SERVICES: ServiceItem[] = [
     turnaround: "Guided coordination",
     examples: ["Hague Apostille Prep", "Consular Attestation", "Certified Translations"],
     iconName: "globe",
+    imageSrc: "/images/heritage-columns.jpg",
+    imageAlt: "Indian judicial colonnade with carved State Emblem representing statutory attestation",
   },
   {
     id: "agreements",
@@ -83,6 +93,8 @@ export const SERVICES: ServiceItem[] = [
     turnaround: "Appointment preferred",
     examples: ["Leave & Licence", "Partnership Deeds", "Memoranda & Declarations"],
     iconName: "fileText",
+    imageSrc: "/images/document-prep.jpg",
+    imageAlt: "Reviewing bound legal agreement in formal chambers",
   },
   {
     id: "commercial",
@@ -92,6 +104,8 @@ export const SERVICES: ServiceItem[] = [
     turnaround: "Priority chamber service",
     examples: ["Bills of Exchange", "Board Certifications", "Statutory Protests"],
     iconName: "landmark",
+    imageSrc: "/images/formal-signing.jpg",
+    imageAlt: "Formal execution of corporate deed inside leather presentation folder",
   },
 ];
 

@@ -22,7 +22,7 @@ export function Contact() {
     <section id="contact" className="bg-navy text-surface-white py-20 sm:py-24 lg:py-28">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-          {/* Left Column: Chamber Details */}
+          {/* Left Column: Chamber Details + Fort Mumbai Visual */}
           <div className="lg:col-span-5">
             <Reveal>
               <div className="flex items-center gap-3 mb-4">
@@ -44,7 +44,23 @@ export function Contact() {
             </Reveal>
 
             <Reveal delay={0.1}>
-              <div className="mt-10 space-y-6 border-t border-surface-white/15 pt-8">
+              <div className="mt-8 rounded-[8px] border border-surface-white/15 bg-surface-white/[0.04] p-2.5">
+                <div className="aspect-[16/9] rounded-[6px] overflow-hidden">
+                  <img
+                    src="/images/bombay-high-court.jpg"
+                    alt="Heritage architecture in Fort, Mumbai near Horniman Circle"
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <p className="px-2 pt-2.5 pb-1 text-[12px] text-surface-white/75 flex items-center justify-between">
+                  <span>Horniman Circle • Fort Legal District</span>
+                  <span className="text-gold">Mumbai 400001</span>
+                </p>
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.14}>
+              <div className="mt-8 space-y-5 border-t border-surface-white/15 pt-7">
                 <div className="flex items-start gap-4">
                   <MapPin
                     className="w-5 h-5 text-gold shrink-0 mt-0.5"

@@ -8,19 +8,49 @@ export function About() {
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-          {/* Left Column: Chamber Architecture Photography */}
+          {/* Left Column: Dual Chamber & Fort Mumbai Heritage Photography */}
           <Reveal className="lg:col-span-5">
-            <div className="bg-surface-white p-2.5 rounded-[8px] border border-border-light shadow-subtle">
-              <div className="aspect-[4/5] rounded-[6px] overflow-hidden">
-                <img
-                  src="/images/chamber-library.jpg"
-                  alt="Quiet timber-lined legal library and consultation chamber"
-                  className="w-full h-full object-cover object-center"
-                />
+            <div className="space-y-4">
+              <div className="bg-surface-white p-2.5 rounded-[8px] border border-border-light shadow-subtle">
+                <div className="aspect-[4/4] rounded-[6px] overflow-hidden">
+                  <img
+                    src="/images/chamber-library.jpg"
+                    alt="Quiet timber-lined legal library and consultation chamber"
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <div className="px-3 pt-3 pb-1.5 flex items-center justify-between text-[12.5px] text-ink-secondary">
+                  <span>Heritage Chambers, Fort, Mumbai</span>
+                  <span className="text-gold font-medium">Est. 1998</span>
+                </div>
               </div>
-              <div className="px-3 pt-3 pb-1.5 flex items-center justify-between text-[12.5px] text-ink-secondary">
-                <span>Heritage Chambers, Fort, Mumbai</span>
-                <span className="text-gold font-medium">Est. 1998</span>
+
+              <div className="grid grid-cols-2 gap-4">
+                <div className="bg-surface-white p-2 rounded-[8px] border border-border-light shadow-subtle">
+                  <div className="aspect-[4/3] rounded-[5px] overflow-hidden">
+                    <img
+                      src="/images/bombay-high-court.jpg"
+                      alt="Historic Gothic stone architecture of the Fort legal precinct in Mumbai"
+                      className="w-full h-full object-cover object-center"
+                    />
+                  </div>
+                  <p className="px-1.5 pt-2 pb-0.5 text-[11.5px] text-ink-secondary truncate">
+                    Fort Legal Precinct, Mumbai
+                  </p>
+                </div>
+
+                <div className="bg-surface-white p-2 rounded-[8px] border border-border-light shadow-subtle">
+                  <div className="aspect-[4/3] rounded-[5px] overflow-hidden">
+                    <img
+                      src="/images/indian-advocate.jpg"
+                      alt="Indian advocate reviewing sworn declarations at chamber desk"
+                      className="w-full h-full object-cover object-center"
+                    />
+                  </div>
+                  <p className="px-1.5 pt-2 pb-0.5 text-[11.5px] text-ink-secondary truncate">
+                    Personal Verification Desk
+                  </p>
+                </div>
               </div>
             </div>
           </Reveal>
@@ -42,10 +72,10 @@ export function About() {
               <div className="mt-6 space-y-5 text-[15.5px] sm:text-[16.5px] leading-[1.75] text-ink-primary">
                 <p>
                   Founded by Advocate Raghavendra Deshmukh, an appointed Notary
-                  Public under the Notaries Act, 1952, our chambers serve
-                  individuals, corporate legal departments, scheduled banks, and
-                  non-resident Indians requiring authoritative verification of
-                  critical instruments.
+                  Public under the Notaries Act, 1952, our chambers near
+                  Horniman Circle serve individuals, corporate legal
+                  departments, scheduled banks, and non-resident Indians
+                  requiring authoritative verification of critical instruments.
                 </p>
                 <p className="text-ink-secondary">
                   Unlike transactional stamp counters, we approach every

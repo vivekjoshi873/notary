@@ -45,7 +45,7 @@ export function Services() {
           </p>
         </Reveal>
 
-        {/* 6-Card Grid */}
+        {/* 6-Card Grid with Editorial Photography */}
         <div className="mt-12 sm:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
           {SERVICES.map((service, idx) => {
             const Icon = ICON_MAP[service.iconName];
@@ -54,28 +54,42 @@ export function Services() {
                 <motion.article
                   whileHover={{ y: -3 }}
                   transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-                  className="h-full flex flex-col justify-between bg-surface-white border border-border-light rounded-[8px] p-7 sm:p-8 shadow-subtle hover:shadow-elevated hover:border-gold/50 transition-all duration-300"
+                  className="h-full flex flex-col justify-between bg-surface-white border border-border-light rounded-[8px] overflow-hidden shadow-subtle hover:shadow-elevated hover:border-gold/50 transition-all duration-300 group"
                 >
                   <div>
-                    <div className="flex items-center justify-between mb-6">
-                      <div className="w-10 h-10 rounded-[6px] bg-ivory border border-border-light flex items-center justify-center">
-                        <Icon className="w-5 h-5 text-gold" strokeWidth={1.6} />
-                      </div>
-                      <span className="text-[12px] font-medium text-ink-secondary tracking-[0.03em]">
-                        {service.turnaround}
-                      </span>
+                    {/* Editorial Thumbnail */}
+                    <div className="aspect-[16/10] w-full overflow-hidden border-b border-border-light bg-surface-light">
+                      <img
+                        src={service.imageSrc}
+                        alt={service.imageAlt}
+                        className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                      />
                     </div>
 
-                    <h3 className="font-serif font-normal text-navy text-[22px] sm:text-[23px] leading-[1.28] tracking-[-0.01em]">
-                      {service.title}
-                    </h3>
+                    <div className="p-6 sm:p-7">
+                      <div className="flex items-center justify-between mb-4">
+                        <div className="w-9 h-9 rounded-[6px] bg-ivory border border-border-light flex items-center justify-center">
+                          <Icon
+                            className="w-4 h-4 text-gold"
+                            strokeWidth={1.6}
+                          />
+                        </div>
+                        <span className="text-[12px] font-medium text-ink-secondary tracking-[0.03em]">
+                          {service.turnaround}
+                        </span>
+                      </div>
 
-                    <p className="mt-3 text-[15.5px] leading-[1.68] text-ink-secondary">
-                      {service.description}
-                    </p>
+                      <h3 className="font-serif font-normal text-navy text-[21px] sm:text-[23px] leading-[1.28] tracking-[-0.01em]">
+                        {service.title}
+                      </h3>
+
+                      <p className="mt-3 text-[15px] leading-[1.68] text-ink-secondary">
+                        {service.description}
+                      </p>
+                    </div>
                   </div>
 
-                  <div className="mt-7 pt-5 border-t border-border-light flex items-center justify-between gap-3">
+                  <div className="px-6 sm:px-7 pb-6 pt-4 border-t border-border-light flex items-center justify-between gap-3">
                     <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[12.5px] text-ink-primary">
                       {service.examples.slice(0, 2).map((example) => (
                         <li key={example} className="flex items-center gap-1.5">

@@ -11,7 +11,7 @@ export function Hero() {
       className="bg-ivory border-b border-border-light overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-20 lg:py-28">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
           {/* Left Column: Editorial Copy */}
           <div className="lg:col-span-7">
             <motion.div
@@ -105,7 +105,7 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* Right Column: Editorial Photography */}
+          {/* Right Column: Dual Editorial Photography */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -122,16 +122,25 @@ export function Hero() {
               </div>
             </div>
 
-            {/* Subtle Chamber Verification Badge */}
-            <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-6 bg-surface-white border border-border-light rounded-[8px] px-5 py-4 shadow-elevated max-w-xs">
-              <div className="flex items-start gap-3">
-                <ShieldCheck className="w-5 h-5 text-gold shrink-0 mt-0.5" />
-                <div>
-                  <p className="text-[13.5px] font-semibold text-navy">
-                    Ministry of Law &amp; Justice
-                  </p>
-                  <p className="text-[12.5px] text-ink-secondary leading-relaxed mt-0.5">
-                    Appointed Central Government Notary • Fort Chambers, Mumbai
+            {/* Secondary Indian Notary Chamber Card */}
+            <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-left-8 bg-surface-white border border-border-light rounded-[8px] p-2.5 shadow-elevated sm:w-[270px]">
+              <div className="flex items-center gap-3">
+                <div className="w-16 h-16 rounded-[6px] overflow-hidden shrink-0 border border-border-light">
+                  <img
+                    src="/images/indian-advocate.jpg"
+                    alt="Indian advocate reviewing legal documentation in chambers"
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <div className="pr-1">
+                  <div className="flex items-center gap-1.5">
+                    <ShieldCheck className="w-3.5 h-3.5 text-gold shrink-0" />
+                    <p className="text-[12.5px] font-semibold text-navy leading-tight">
+                      Govt. of India Notary
+                    </p>
+                  </div>
+                  <p className="text-[11.5px] text-ink-secondary leading-snug mt-1">
+                    Fort Chambers, Mumbai • Sec. 8 Notaries Act, 1952
                   </p>
                 </div>
               </div>

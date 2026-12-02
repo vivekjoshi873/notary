@@ -49,27 +49,43 @@ export function WhyChooseUs() {
             </div>
           </div>
 
-          {/* Right Column: Close-up Document Photography + Editorial Note */}
+          {/* Right Column: Dual Indian Statutory & Document Photography */}
           <Reveal delay={0.12} className="lg:col-span-5">
             <div className="space-y-5">
               <div className="bg-surface-white p-2.5 rounded-[8px] border border-border-light shadow-subtle">
-                <div className="aspect-[4/5] rounded-[6px] overflow-hidden">
+                <div className="aspect-[4/3] rounded-[6px] overflow-hidden">
                   <img
-                    src="/images/formal-signing.jpg"
-                    alt="Close-up of formal document execution inside an archival presentation folio"
+                    src="/images/heritage-columns.jpg"
+                    alt="Sandstone Indian judicial colonnade displaying the carved State Emblem"
                     className="w-full h-full object-cover object-center"
                   />
                 </div>
+                <div className="px-2.5 pt-2.5 pb-1 flex items-center justify-between text-[12px] text-ink-secondary">
+                  <span>Statutory Standing Under Indian Law</span>
+                  <span className="text-gold font-medium">Notaries Act, 1952</span>
+                </div>
               </div>
 
-              <div className="bg-surface-light border border-border-light rounded-[8px] p-6">
-                <p className="font-serif italic text-[17.5px] leading-[1.6] text-navy">
-                  “Precision in attestation protects the evidentiary weight of
-                  your signature long after the document leaves our desk.”
-                </p>
-                <p className="mt-3 text-[13px] font-medium text-ink-secondary">
-                  — Adv. Raghavendra Deshmukh, Notary Public
-                </p>
+              <div className="grid grid-cols-1 sm:grid-cols-12 gap-5 items-stretch">
+                <div className="sm:col-span-5 bg-surface-white p-2 rounded-[8px] border border-border-light shadow-subtle">
+                  <div className="aspect-[4/4] h-full rounded-[6px] overflow-hidden">
+                    <img
+                      src="/images/formal-signing.jpg"
+                      alt="Close-up of formal document execution inside an archival presentation folio"
+                      className="w-full h-full object-cover object-center"
+                    />
+                  </div>
+                </div>
+
+                <div className="sm:col-span-7 bg-surface-light border border-border-light rounded-[8px] p-6 flex flex-col justify-center">
+                  <p className="font-serif italic text-[17px] leading-[1.6] text-navy">
+                    “Precision in attestation protects the evidentiary weight of
+                    your signature long after the document leaves our desk.”
+                  </p>
+                  <p className="mt-3 text-[13px] font-medium text-ink-secondary">
+                    — Adv. Raghavendra Deshmukh, Notary Public
+                  </p>
+                </div>
               </div>
             </div>
           </Reveal>
